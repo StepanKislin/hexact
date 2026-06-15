@@ -7,6 +7,7 @@ let detectionsHistory = [];
 let backgroundMat = null;
 let isBackgroundCalibrated = false;
 let CONFIDENCE_THRESHOLD = 55;
+
 let MIN_AREA = 600;            // Оптимальный размер для фильтрации мелких контуров резьбы
 let MAX_AREA = 30000;
 
