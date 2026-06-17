@@ -1,6 +1,7 @@
 let video, canvas, ctx, debugCanvas, debugCtx, warningDiv, statusDiv, instructionsDiv;
 let currentListDiv, detectionsList, countSpan;
 let totalCountEl, warningCountEl, rejectCountEl, correctCountEl;
+
 let isStreamActive = false;
 let currentTab = 'bolts';
 let detectionsHistory = [];
